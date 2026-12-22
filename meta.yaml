@@ -2,6 +2,11 @@ name: coralogix-opentelemetry-go
 deployable_type: library
 enabled: true
 lifecycle_status: development
+code_language: go
+# CNB suites with the Go defaults: unit `go test ./...`, lint `go vet ./...`, format gofmt.
+tests: {}
+build_configuration:
+  engine: cnb
 cx_metadata:
   cx_feature_id: tracing
   cx_service_rnd_owner_id: veni-vici
