@@ -8,8 +8,8 @@ import (
 )
 
 const (
-	TransactionIdentifier                      = "cgx.transaction"
-	TransactionIdentifierRoot                  = "cgx.transaction.root"
+	TransactionIdentifier     = "cgx.transaction"
+	TransactionIdentifierRoot = "cgx.transaction.root"
 	// TransactionIdentifierExplicit marks an application StartNewTransaction
 	// override so the processor can distinguish it from sampler-injected names.
 	TransactionIdentifierExplicit              = "cgx.transaction.explicit"
