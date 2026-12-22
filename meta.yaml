@@ -3,6 +3,8 @@ deployable_type: library
 enabled: true
 lifecycle_status: development
 code_language: go
+# Go modules are published by git tag (release.yml); PH has no Go publish step.
+publish: false
 # CNB suites with the Go defaults: unit `go test ./...`, lint `go vet ./...`, format gofmt.
 tests: {}
 build_configuration:
